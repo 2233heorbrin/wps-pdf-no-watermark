@@ -1,5 +1,9 @@
 # 更新记录
 
+## v1.0.1 - 2026-12-24
+
+- 修正 `start_watermark_free.bat` 的 `pythonw` 定位逻辑：由 `py -<版本>` 解析真实 `pythonw.exe` 路径，兼容本机 py 启动器。
+
 ## v1.0.0 - 2026-12-24
 
 - 新增 `patch_wps_pdf_no_watermark.py`：对 WPS Office 12.1.0.30321 的 `kufepdfcommon.dll` 打 4 点补丁，把 `TrialFlag edit` 从 `1` 翻为 `0`。
