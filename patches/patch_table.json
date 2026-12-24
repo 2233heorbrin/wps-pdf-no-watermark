@@ -1,0 +1,15 @@
+{
+  "target": "kufepdfcommon.dll",
+  "verified_version": "WPS Office 12.1.0.30321",
+  "architecture": "x86 (PE32)",
+  "image_base": "0x10000000",
+  "text_section": {"rva": "0x1000", "raw_ptr": "0x400", "file_to_rva_delta": "0xC00"},
+  "original_sha256": "2e7eb4a8ef558ce7244b697a5982fd1a8b0490771118ea6dfd22341610fe174e",
+  "patched_sha256": "d64ef49de37d9c56ec4cfe89cea9313987e01fa74993f393263653061c5e40b4",
+  "patches": [
+    {"file_offset": "0x1E2521", "rva": "0x1E3121", "va": "0x101E3121", "old": "0f94c0", "new": "31c090", "effect": "force AL=0 before mov [edi+0xe9], al"},
+    {"file_offset": "0x1D8CE3", "rva": "0x1D98E3", "va": "0x101D98E3", "old": "0f85a6000000", "new": "909090909090", "effect": "NOP FindEditTrialWatermark e9 hit branch"},
+    {"file_offset": "0x1DAE03", "rva": "0x1DBA03", "va": "0x101DBA03", "old": "0f44ca", "new": "8bca90", "effect": "always select '0' for TrialFlag edit in XML serializer"},
+    {"file_offset": "0x4D4153", "rva": "0x4D4D53", "va": "0x104D4D53", "old": "7414", "new": "eb14", "effect": "skip trial watermark draw branch"}
+  ]
+}

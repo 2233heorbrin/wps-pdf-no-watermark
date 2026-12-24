@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.lock
+*.tmp
+*.pdf
+*.dll
+*.bak-*
+backups/
+.DS_Store
